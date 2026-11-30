@@ -47,53 +47,38 @@ footer{
     text-align: center;
 }
 
-/* TEMA ESCURO */
-.tema-escuro p {
-  color: xxx;
+html{
+  scroll-behavior: smooth;
 }
 
-.tema-escuro header p {
-  color: xxx;
-  font-weight: 600;
-}
-
-.tema-escuro a {
-  color: xxx;
-}
-
-.tema-escuro button {
-  border: none;
-  background-color: xxx;
-  color: xxx;
-}
-
-.tema-escuro article {
-  background-color: #f7eeee0c;
-}
-
-.tema-escuro h2 {
-  color: xxx;
-}
-
-.tema-escuro .artigo-autor {
-  color: xxx;
-}
-
-.tema-escuro .btn-tema-escuro {
-  background-color: xxx;
-}
-
-.btn-tema-escuro {
+.btn-topo{
   position: fixed;
-  bottom: 16px;
-  right: 16px;
-  font-size: 32px;
-  padding: 12px;
-  background-color: xxx;
+  right: 20px;
+  bottom: 20px;
+  padding: 12px 16px;
+  background-color: #0f172a;
+  color: white;
+  text-decoration: none;
   border-radius: 50%;
 }
 
-.tema-escuro footer {
-  background-color: ;
-  color: ;
+/* adicionar o tema escuro no css */
+/* TEMA ESCURO */
+.tema-escuro {
+    background-color: #0f172a;
+}
+
+.tema-escuro main {
+    background-color: #0f172a;
+    color: white;
+}
+
+.tema-escuro article {
+    background-color: #1e293b;
+    color: white;
+}
+
+.btn-tema-escuro {
+    padding: 8px 12px;
+    cursor: pointer;
 }
