@@ -1,27 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    max-width: 100vw;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
 header{
     background-color: #183C63;
-    color: white;
+    color: azure;
     text-align: center;
-    max-width: 100%;
+    max-width: 100%; /*deixei o cabecalho na largura do site */
     margin: 0 auto;
-    padding: 14px;
+    padding: 14px; /*diminui o padding*/
 }
 
 main{
-    background-color: white;
+    background-color: azure;
     color: #183C63;
-    max-width: 800px;
+   /* max-width: 800px;        EXCLUIR ESSA LINHA  */
     margin: 0 auto;
     padding: 16px;
-    display: flex;
+    display: flex; /* ADICIONAR */
     flex-wrap: wrap;
 }
 
 article{
-
-}
-
-article{
+    display: flex;
     margin: 16px;
     gap: 16px;
     padding: 16px;
@@ -29,7 +36,8 @@ article{
     flex-direction: column;
     align-items: center;
     text-align: center;
-    box-shadow: 2px 2px 10px #183C63;
+    justify-content: center;
+    box-shadow: 2px 2px 10px #9e9a9a4d;
 }
 
 img{
@@ -42,25 +50,12 @@ img{
 }
 
 footer{
-    background-color: #183C63;
+    background-color: lightblue;
     height: 4em;
     text-align: center;
 }
 
-html{
-  scroll-behavior: smooth;
-}
 
-.btn-topo{
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  padding: 12px 16px;
-  background-color: #0f172a;
-  color: white;
-  text-decoration: none;
-  border-radius: 50%;
-}
 
 /* adicionar o tema escuro no css */
 /* TEMA ESCURO */
@@ -81,4 +76,20 @@ html{
 .btn-tema-escuro {
     padding: 8px 12px;
     cursor: pointer;
+}
+
+/* BOTAO FLUTUANTE - voltar ao topo */
+html {
+    scroll-behavior: smooth;
+}
+
+.btn-topo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 12px 16px;
+    background: #183C63;
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
 }
