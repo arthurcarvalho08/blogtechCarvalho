@@ -2,9 +2,9 @@ header{
     background-color: #183C63;
     color: white;
     text-align: center;
-    max-width: 800px;
+    max-width: 100%;
     margin: 0 auto;
-    padding: 16px;
+    padding: 14px;
 }
 
 main{
@@ -33,7 +33,7 @@ img{
 }
 
 footer{
-    background-color: lightblue;
+    background-color: #183C63;
     height: 4em;
     text-align: center;
 }
