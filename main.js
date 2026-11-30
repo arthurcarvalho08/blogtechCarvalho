@@ -14,3 +14,9 @@ botoes.forEach(function (botao){
         }
     }
 });
+
+const btnTemaEscuro = document.querySelector(".btn-tema-escuro");
+
+btnTemaEscuro.addEventListener("click", function (){
+    document.body.classList.toggle("tema-escuro");
+});
